@@ -1,0 +1,29 @@
+name: notes_app
+description: A Flutter notes app with Supabase backend
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.5.0
+  flutter_dotenv: ^5.1.0
+  flutter_riverpod: ^2.5.1
+  cupertino_icons: ^1.0.2
+
+dependency_overrides:
+  app_links: 3.4.5
+  sign_in_with_apple: 6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
